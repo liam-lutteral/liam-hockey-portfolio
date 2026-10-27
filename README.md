@@ -2,7 +2,7 @@
 
 **Dos superficies. Una misma pasión.** Portfolio web de Liam Lutteral: hockey sobre hielo, hockey sobre rollers y la conexión entre las dos disciplinas.
 
-![Vista previa del portfolio](docs/vista_previa.png)
+![Foto del portfolio deportivo](site/assets/01_portada_hielo.png)
 
 ## Estado del proyecto
 
@@ -23,10 +23,6 @@ site/
   styles.css         Diseño y animaciones CSS
   script.js          Scroll, parallax, galerías y menú
   assets/            Fotografías del portfolio
-
-docs/
-  Portfolio_Liam_Lutteral_Actualizado.pptx  Presentación de referencia
-  vista_previa.png                       Vista previa del sitio
 
 .github/workflows/pages.yml  Publicación automática en GitHub Pages
 tests/test_site.py          Verificación rápida de archivos y enlaces
@@ -59,7 +55,7 @@ Todas las rutas están en `site/assets/`. Podés reemplazar cada foto manteniend
 
 ## Publicar en GitHub Pages
 
-1. Subí los archivos a una rama `main` de GitHub.
+1. Los archivos ya están subidos a la rama `main` de GitHub.
 2. En el repositorio, abrí **Settings → Pages**.
 3. En **Build and deployment**, seleccioná **GitHub Actions** como fuente.
 4. Ejecutá el flujo **Publicar portfolio en GitHub Pages** desde la pestaña **Actions** o hacé un nuevo push a `main`.
@@ -70,6 +66,7 @@ GitHub Pages requiere que el repositorio y el plan de GitHub permitan publicar s
 ## Referencias de diseño
 
 - [Figma del portfolio](https://www.figma.com/design/CiVQpFjG02iovCnNwC55qP)
-- Portfolio deportivo modificado incluido en `docs/`.
+- [Diseño y fotografías de referencia en Figma](https://www.figma.com/design/CiVQpFjG02iovCnNwC55qP).
+- El archivo PowerPoint de referencia no está en este repositorio; la web completa y todas las fotos que utiliza sí.
 
 **Fotografías y contenidos personales:** titularidad de sus autores. No se añade ninguna licencia de reutilización.

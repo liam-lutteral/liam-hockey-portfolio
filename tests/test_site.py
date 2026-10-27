@@ -1,10 +1,11 @@
-"""Comprobaciones básicas del portfolio, sin dependencias externas."""
+"""Pruebas básicas del portfolio web, sin dependencias externas."""
 from pathlib import Path
 import re
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
+
 
 class PortfolioTest(unittest.TestCase):
     def test_files_required(self):
@@ -13,10 +14,10 @@ class PortfolioTest(unittest.TestCase):
 
     def test_images_resolve(self):
         html = (SITE / "index.html").read_text(encoding="utf-8")
-        files = re.findall(r'(?:src|href|content)=["\\'](assets/[^"\\']+)["\\']', html)
+        files = re.findall(r"""(?:src|href|content)=["'](assets/[^"']+)["']""", html)
         self.assertGreaterEqual(len(files), 8)
-        for f in files:
-            self.assertTrue((SITE / f).is_file(), f)
+        for relative_path in files:
+            self.assertTrue((SITE / relative_path).is_file(), relative_path)
 
     def test_sections(self):
         html = (SITE / "index.html").read_text(encoding="utf-8")
@@ -28,6 +29,7 @@ class PortfolioTest(unittest.TestCase):
         self.assertIn("scrollY*0.79", script)
         self.assertIn("tickerTrack.style.transform", script)
         self.assertIn("prefers-reduced-motion", script)
+
 
 if __name__ == "__main__":
     unittest.main()
