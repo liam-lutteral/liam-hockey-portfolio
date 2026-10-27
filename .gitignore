@@ -1,0 +1,22 @@
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Dependencias y compilaciones
+node_modules/
+dist/
+build/
+.cache/
+
+# Privado
+.env
+.env.*
+!.env.example
+
+# Temporales
+__pycache__/
+*.pyc
+*.log
