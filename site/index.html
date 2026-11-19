@@ -1,158 +1,200 @@
-<!doctype html>
-<html lang="es-AR">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#060b11" />
-  <meta name="description" content="Liam Lutteral. Dos superficies, una misma pasión. Portfolio deportivo de hockey sobre hielo y hockey sobre rollers." />
-  <meta property="og:title" content="LIAM LUTTERAL — DOS SUPERFICIES. UNA MISMA PASIÓN." />
-  <meta property="og:description" content="Mi historia de hockey sobre hielo y rollers, desde los primeros torneos hasta los desafíos internacionales." />
-  <meta property="og:image" content="assets/01_portada_hielo.png" />
-  <title>LIAM LUTTERAL | Dos superficies, una pasión.</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="preload" href="assets/01_portada_hielo.png" as="image" fetchpriority="high" />
-  <link rel="stylesheet" href="styles.css" />
-  <script src="script.js" defer></script>
-</head>
-<body>
-  <div class="load-screen" id="loadScreen" aria-hidden="true">
-    <div class="load-inner"><div class="loader-mark">LL<span class="loader-dot">.</span></div><span class="loader-type">LIAM LUTTERAL / ATHLETE PORTFOLIO</span><div class="load-track"><span></span></div><span class="load-word">PREPARANDO EL HIELO</span></div>
-  </div>
-  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
-  <div class="grain" aria-hidden="true"></div>
-  <div class="cursor" id="cursor" aria-hidden="true"><span>VER</span></div>
-
-  <header class="site-nav" id="siteNav">
-    <a class="brand" href="#inicio" aria-label="Liam Lutteral: volver al inicio"><span class="brand-mark">LL</span><span class="brand-text">LIAM<br>LUTTERAL</span></a>
-    <span class="nav-center">ARGENTINA <span class="nav-center-slash">/</span> HOCKEY PLAYER</span>
-    <nav class="desktop-links" aria-label="Secciones principales">
-      <a href="#historia">HISTORIA</a><a href="#hielo">HIELO</a><a href="#rollers">ROLLERS</a><a href="#dualidad">DUALIDAD</a>
-    </nav>
-    <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
-  </header>
-  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
-    <div class="mobile-menu-inner"><span class="menu-hint">NAVEGÁ MI HISTORIA / 2026</span><a href="#historia">HISTORIA <small>01</small></a><a href="#hielo">HIELO <small>02</small></a><a href="#rollers">ROLLERS <small>03</small></a><a href="#dualidad">DUALIDAD <small>04</small></a><span class="menu-footer">LIAM LUTTERAL © 2026</span></div>
-  </div>
-
-  <main>
-    <section class="hero" id="inicio" aria-label="Presentación de Liam Lutteral">
-      <div class="hero-photo" data-parallax="0.22"><img src="assets/01_portada_hielo.png" alt="Liam practicando hockey sobre hielo con la camiseta de Argentina" fetchpriority="high" /></div>
-      <div class="hero-shading"></div>
-      <div class="hero-vertical" aria-hidden="true">ARGENTINA — HOCKEY / 2026</div>
-      <div class="hero-content">
-        <div class="eyebrow hero-eyebrow intro-anim"><span class="eyebrow-line"></span>PORTFOLIO DEPORTIVO / 2026</div>
-        <h1 class="hero-name" aria-label="Liam Lutteral"><span class="hero-line"><span>LIAM</span></span><span class="hero-line"><span>LUTTERAL</span></span></h1>
-        <div class="hero-bottom intro-anim">
-          <div class="hero-title"><span class="mini-square"></span><p>DOS SUPERFICIES.<br><em>UNA MISMA PASIÓN.</em></p></div>
-          <p class="hero-subtitle">HOCKEY SOBRE HIELO<br>Y HOCKEY SOBRE ROLLERS.</p>
-        </div>
-      </div>
-      <div class="hero-base"><span>01 / 05 — EL COMIENZO</span><a href="#historia" class="scroll-cta">DESLIZÁ PARA EXPLORAR <span class="scroll-mouse">↓</span></a><span>BA / ARG</span></div>
-      <div class="hero-index" aria-hidden="true">01</div>
-    </section>
-
-    <!-- El movimiento del texto de la franja celeste depende exclusivamente del scroll -->
-    <div class="ticker" id="ticker" aria-label="Hielo, rollers, una misma pasión">
-      <div class="ticker-track" id="tickerTrack" aria-hidden="true">
-        <div class="ticker-copy"><span>HIELO</span><b>✳</b><span>ROLLERS</span><b>✳</b><span>UNA MISMA PASIÓN</span><b>✳</b></div>
-        <div class="ticker-copy"><span>HIELO</span><b>✳</b><span>ROLLERS</span><b>✳</b><span>UNA MISMA PASIÓN</span><b>✳</b></div>
-        <div class="ticker-copy"><span>HIELO</span><b>✳</b><span>ROLLERS</span><b>✳</b><span>UNA MISMA PASIÓN</span><b>✳</b></div>
-        <div class="ticker-copy"><span>HIELO</span><b>✳</b><span>ROLLERS</span><b>✳</b><span>UNA MISMA PASIÓN</span><b>✳</b></div>
-      </div>
-    </div>
-
-    <section id="historia" class="intro section-pad">
-      <div class="section-top reveal"><span class="crosshair">+</span><span>01 — EL PUNTO DE PARTIDA</span><span>MI HISTORIA / ARGENTINA</span></div>
-      <div class="intro-grid">
-        <div class="intro-heading"><span class="kicker reveal">SOBRE MÍ / MI HISTORIA</span><h2 class="display intro-display" data-split>UNA<br>HISTORIA.<br><span>DOS</span><br>SUPERFICIES.</h2><span class="intro-arrow reveal">↘</span></div>
-        <div class="intro-right"><p class="intro-text reveal">Empecé a jugar al hockey de chico. Con el tiempo, encontré dos formas de vivir el mismo deporte: sobre hielo y sobre rollers. <strong>Cada modalidad cambió mi manera de moverme, leer el juego y competir.</strong></p>
-          <div class="intro-media">
-            <figure class="media-reveal media-portrait hover-photo"><img src="assets/02_equipo_hielo.jpeg" alt="Liam con compañeros de la selección argentina de hockey sobre hielo" loading="lazy" /><figcaption>EL EQUIPO / HIELO</figcaption></figure>
-            <figure class="media-reveal media-landscape hover-photo"><img src="assets/03_roller_posicion.jpeg" alt="Liam jugando hockey sobre rollers en la pista" loading="lazy" /><figcaption>LA OTRA SUPERFICIE / ROLLERS</figcaption></figure>
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <meta content="Portfolio deportivo de Liam Lutteral. Hockey sobre hielo y rollers." name="description"/>
+    <title>Liam Lutteral — Hockey</title>
+    <link href="styles.css" rel="stylesheet"/>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <main id="viewport">
+      <div id="portfolio">
+        <!-- MENÚ -->
+        <section style="background:#080b10;height:96px">
+          <div class="elemento" style="background:#58cce8;height:44px;left:52px;top:26px;width:46px"></div>
+          <p class="titulo" style="line-height:28px;left:62px;width:30px;height:30px;color:#080b10;font-size:23px;top:33px">LL</p>
+          <p class="titulo" style="height:30px;line-height:23.1px;left:116px;color:#f5f9fc;font-size:22px;top:31px;letter-spacing:1px;width:320px">LIAM LUTTERAL</p>
+          <p class="texto" style="font-weight:700;height:30px;line-height:14.63px;left:538px;color:#9db0be;font-size:11px;top:39px;letter-spacing:1.5px;width:355px;white-space:pre-wrap">PORTFOLIO DEPORTIVO   /   2026</p>
+          <a href="#hielo" class="texto" style="font-weight:700;height:30px;line-height:15.96px;left:1010px;color:#f5f9fc;font-size:12px;top:40px;letter-spacing:1px;width:72px">HIELO</a>
+          <a href="#rollers" class="texto" style="font-weight:700;height:30px;line-height:15.96px;left:1102px;color:#f5f9fc;font-size:12px;top:40px;letter-spacing:1px;width:100px">ROLLERS</a>
+          <a href="#dualidad" class="texto" style="font-weight:700;height:30px;line-height:15.96px;left:1215px;color:#f5f9fc;font-size:12px;top:40px;letter-spacing:1px;width:125px">DUALIDAD</a>
+          <div class="elemento" style="background:#254456;height:1px;left:0;top:95px;width:1440px"></div>
+        </section>
+        <!-- PORTADA -->
+        <section style="background:#0a0f15;height:804px">
+          <div class="elemento" style="background:rgba(10,15,21,0.77);height:804px;left:575px;top:0;width:190px"></div>
+          <div class="elemento" style="background:#0a0f15;height:804px;left:0;top:0;width:640px"></div>
+          <div class="elemento" style="background:#58cce8;height:36px;left:59px;top:82px;width:4px"></div>
+          <p class="texto" style="font-weight:700;height:30px;line-height:15.96px;left:82px;color:#d7f4ff;font-size:12px;top:83px;letter-spacing:1.6px;width:560px;white-space:pre-wrap">ATLETA ARGENTINO   /   HOCKEY SOBRE HIELO Y ROLLERS</p>
+          <h1 class="titulo" style="height:30px;line-height:240px;left:62px;color:#f5f9fc;font-size:232px;top:138px;letter-spacing:-3px;width:630px">LIAM</h1>
+          <p class="titulo" style="height:30px;line-height:171px;left:62px;color:#f5f9fc;font-size:161px;top:378px;letter-spacing:-1px;width:815px">LUTTERAL</p>
+          <div class="elemento" style="background:#58cce8;height:7px;left:64px;top:601px;width:70px"></div>
+          <div class="titulo" style="height:30px;line-height:0;left:62px;color:#d7f4ff;font-size:38px;top:630px;letter-spacing:1px;width:540px">
+            <p style="line-height:45px">DOS SUPERFICIES.</p>
+            <p style="line-height:45px">UNA MISMA PASIÓN.</p>
           </div>
-        </div>
+          <a href="#historia" class="texto" style="font-weight:700;height:30px;line-height:13.3px;left:66px;color:#9db0be;font-size:10px;top:759px;letter-spacing:2px;width:400px">SCROLL PARA DESCUBRIR LA HISTORIA</a>
+          <p class="texto" style="transform:translateX(-100%);font-weight:700;height:30px;line-height:15.96px;left:1374px;color:#f5f9fc;font-size:12px;text-align:right;top:755px;letter-spacing:2px;width:206px;white-space:pre-wrap">001  /  2026</p>
+          <div class="elemento" style="height:632px;left:670px;top:62.0px;width:790px">
+            <img alt="Liam jugando al hockey sobre hielo" decoding="async" src="assets/55a41.png" class="elemento" style="inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%"/>
+          </div>
+        </section>
+        <!-- # FRANJA HIELO X ROLLERS - LA FUNCIÓN ESTÁ EN script.js -->
+        <section style="background:#58cce8;height:78px">
+          <p id="marquee" class="titulo" style="height:30px;line-height:49px;left:-30px;color:#080b10;font-size:40px;top:13px;letter-spacing:3px;width:max-content;white-space:pre;will-change:transform">HIELO     ×     ROLLERS     ×     HIELO     ×     ROLLERS     ×     HIELO     ×     ROLLERS     ×     HIELO     ×     ROLLERS     ×     HIELO     ×     ROLLERS     ×     HIELO     ×     ROLLERS     ×     HIELO     ×     ROLLERS     ×     HIELO     ×     ROLLERS     ×     HIELO     ×     ROLLERS     ×     HIELO     ×     ROLLERS     ×     HIELO     ×     ROLLERS     ×     HIELO     ×     ROLLERS     ×</p>
+        </section>
+        <!-- MI HISTORIA -->
+        <section id="historia" style="background:#071823;height:700px">
+          <div class="elemento" style="background:#58cce8;height:3px;left:70px;top:77px;width:22px"></div>
+          <p class="texto" style="font-weight:700;height:30px;line-height:18px;left:104px;color:#d7f4ff;font-size:12px;top:74px;letter-spacing:2px;width:440px">MI HISTORIA / DESDE EL PRIMER DÍA</p>
+          <div class="titulo" style="height:30px;line-height:0;left:64px;color:#f5f9fc;font-size:99px;top:120px;letter-spacing:-1px;width:670px">
+            <p style="line-height:108px">DOS FORMAS</p>
+            <p style="line-height:108px">DE VIVIR</p>
+            <p style="line-height:108px">EL MISMO</p>
+            <p style="line-height:108px">DEPORTE.</p>
+          </div>
+          <div class="elemento" style="background:#58cce8;height:7px;left:70px;top:600px;width:90px"></div>
+          <p class="texto" style="font-weight:500;height:30px;line-height:34px;left:712px;color:#d7f4ff;font-size:23px;top:108px;width:550px">Empecé a jugar al hockey de chico. Con los años encontré dos maneras de vivir la misma pasión: una sobre hielo, otra sobre ruedas. Cada superficie me formó como jugador y me enseñó algo distinto.</p>
+          <p class="texto" style="font-weight:700;height:30px;line-height:15.96px;left:544px;color:#9db0be;font-size:12px;top:659px;letter-spacing:1.6px;width:520px">UNA HISTORIA / DOS DISCIPLINAS</p>
+          <div class="elemento" style="height:331px;left:1028px;top:306px;width:224px">
+            <div class="elemento" style="inset:0;overflow:hidden;pointer-events:none">
+              <img alt="Liam con su equipo" decoding="async" src="assets/1937c.png" class="elemento" style="height:100.1%;left:-85.27%;max-width:none;top:-0.05%;width:221.88%"/>
+            </div>
+          </div>
+          <div class="elemento" style="height:330px;left:777px;top:307.0px;width:220px">
+            <img alt="Equipo de hockey sobre hielo" decoding="async" src="assets/5fcab.png" class="elemento" style="inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%"/>
+          </div>
+        </section>
+        <!-- HOCKEY SOBRE HIELO -->
+        <section id="hielo" style="background:#0d2332;height:930px">
+          <div class="elemento" style="background:rgba(10,15,21,0.28);height:195px;left:0;top:735px;width:850px"></div>
+          <div class="elemento" style="background:#58cce8;left:47px;width:75px;height:75px;top:47px"></div>
+          <p class="titulo" style="height:30px;line-height:66px;left:60px;color:#080b10;font-size:53px;top:55px;width:60px">01</p>
+          <div class="elemento" style="background:#58cce8;height:930px;left:850px;top:0;width:2px"></div>
+          <p class="texto" style="font-weight:700;height:30px;line-height:18.62px;left:916px;color:#58cce8;font-size:14px;top:90px;letter-spacing:2px;width:440px;white-space:pre-wrap">CAPÍTULO UNO   /   01</p>
+          <div class="titulo" style="height:30px;line-height:0;left:907px;color:#f5f9fc;font-size:104px;top:176px;width:500px">
+            <p style="line-height:115px">HOCKEY</p>
+            <p style="line-height:115px">SOBRE</p>
+            <p style="line-height:115px">HIELO.</p>
+          </div>
+          <div class="elemento" style="background:#58cce8;height:7px;left:917px;top:535px;width:80px"></div>
+          <div class="titulo" style="height:30px;line-height:0;left:917px;color:#d7f4ff;font-size:35px;top:568px;width:435px">
+            <p style="line-height:46px">VELOCIDAD.</p>
+            <p style="line-height:46px">CONTROL.</p>
+            <p style="line-height:46px">PRECISIÓN.</p>
+          </div>
+          <p class="texto" style="font-weight:400;height:30px;line-height:27px;left:915px;color:#9db0be;font-size:18px;top:748px;width:425px">Desde los torneos de menores hasta representar a Argentina y entrenar en Canadá. El hielo me enseñó a leer el juego y a decidir en movimiento.</p>
+          <div class="elemento" style="height:712px;left:-2px;top:152.0px;width:852px">
+            <div class="elemento" style="inset:0;overflow:hidden;pointer-events:none">
+              <img alt="Partido de hockey sobre hielo" decoding="async" src="assets/45ed7.png" class="elemento" style="height:100.02%;left:-64.44%;max-width:none;top:-0.01%;width:239.08%"/>
+            </div>
+          </div>
+        </section>
+        <!-- TRAYECTORIA EN HIELO -->
+        <section style="background:#0a0f15;height:540px">
+          <div class="elemento" style="background:#58cce8;height:3px;left:70px;top:58px;width:22px"></div>
+          <p class="texto" style="font-weight:700;height:30px;line-height:18px;left:104px;color:#d7f4ff;font-size:12px;top:55px;letter-spacing:2px;width:440px">ICE HOCKEY / TRAYECTORIA</p>
+          <p class="titulo" style="height:30px;line-height:76px;left:65px;color:#f5f9fc;font-size:65px;top:93px;width:1280px">EN EL HIELO, CADA AÑO CUENTA.</p>
+          <div class="elemento" style="background:#254456;height:1px;left:68px;top:249px;width:1305px"></div>
+          <div class="elemento" style="background:#58cce8;left:68px;width:18px;height:18px;top:238px"></div>
+          <p class="titulo" style="height:30px;line-height:42px;left:68px;color:#58cce8;font-size:37px;top:283px;width:275px">2017–19</p>
+          <p class="texto" style="font-weight:700;height:30px;line-height:24px;left:68px;color:#f5f9fc;font-size:17px;top:345px;width:288px">COPA HONOR Y RESPETO</p>
+          <p class="texto" style="font-weight:400;height:30px;line-height:24px;left:68px;color:#9db0be;font-size:15px;top:392px;width:275px">Primeros torneos y formación en categorías de menores.</p>
+          <div class="elemento" style="background:#58cce8;left:402px;width:18px;height:18px;top:238px"></div>
+          <p class="titulo" style="height:30px;line-height:42px;left:402px;color:#58cce8;font-size:37px;top:283px;width:275px">2022</p>
+          <p class="texto" style="font-weight:700;height:30px;line-height:24px;left:402px;color:#f5f9fc;font-size:17px;top:345px;width:288px">TORNEO METROPOLITANO</p>
+          <p class="texto" style="font-weight:400;height:30px;line-height:24px;left:402px;color:#9db0be;font-size:15px;top:392px;width:275px">Competencia y desarrollo dentro del hockey argentino.</p>
+          <div class="elemento" style="background:#58cce8;left:736px;width:18px;height:18px;top:238px"></div>
+          <p class="titulo" style="height:30px;line-height:42px;left:736px;color:#58cce8;font-size:37px;top:283px;width:275px">2023</p>
+          <p class="texto" style="font-weight:700;height:30px;line-height:24px;left:736px;color:#f5f9fc;font-size:17px;top:345px;width:288px">SELECCIÓN ARGENTINA</p>
+          <p class="texto" style="font-weight:400;height:30px;line-height:24px;left:736px;color:#9db0be;font-size:15px;top:392px;width:275px">Amerigol LATAM Cup: primer puesto con el seleccionado.</p>
+          <div class="elemento" style="background:#58cce8;left:1070px;width:18px;height:18px;top:238px"></div>
+          <p class="titulo" style="height:30px;line-height:42px;left:1070px;color:#58cce8;font-size:37px;top:283px;width:275px">2025</p>
+          <p class="texto" style="font-weight:700;height:30px;line-height:24px;left:1070px;color:#f5f9fc;font-size:17px;top:345px;width:288px">ENTRENAR EN CANADÁ</p>
+          <p class="texto" style="font-weight:400;height:30px;line-height:24px;left:1070px;color:#9db0be;font-size:15px;top:392px;width:275px">Camp en Sault Ste. Marie, Ontario.</p>
+        </section>
+        <!-- HOCKEY SOBRE ROLLERS -->
+        <section id="rollers" style="background:#071823;height:910px">
+          <div class="elemento" style="background:#071823;height:910px;left:0;top:0;width:660px"></div>
+          <div class="elemento" style="background:rgba(7,24,35,0.38);height:910px;left:620px;top:0;width:100px"></div>
+          <div class="elemento" style="background:#58cce8;left:60px;width:75px;height:75px;top:65px"></div>
+          <p class="titulo" style="height:30px;line-height:66px;left:73px;color:#080b10;font-size:53px;top:72px;width:60px">02</p>
+          <p class="texto" style="font-weight:700;height:30px;line-height:18.62px;left:60px;color:#58cce8;font-size:14px;top:198px;letter-spacing:2px;width:500px;white-space:pre-wrap">CAPÍTULO DOS   /   02</p>
+          <div class="titulo" style="height:30px;line-height:0;left:54px;color:#f5f9fc;font-size:96px;top:263px;width:570px">
+            <p style="line-height:109px">HOCKEY</p>
+            <p style="line-height:109px">SOBRE</p>
+            <p style="line-height:109px">ROLLERS.</p>
+          </div>
+          <div class="elemento" style="background:#58cce8;height:7px;left:60px;top:621px;width:80px"></div>
+          <p class="titulo" style="height:30px;line-height:32px;left:58px;color:#d7f4ff;font-size:26px;top:656px;width:560px">AGILIDAD. LECTURA. ADAPTACIÓN.</p>
+          <p class="texto" style="font-weight:400;height:30px;line-height:29px;left:58px;color:#9db0be;font-size:18px;top:731px;width:494px">De los torneos infantiles a competir en la Liga Argentina de Roller Hockey Hombres A. Una superficie distinta, el mismo compromiso.</p>
+          <p class="texto" style="transform:translateX(-100%);font-weight:700;height:30px;line-height:14.63px;left:1393px;color:#f5f9fc;font-size:11px;text-align:right;top:868px;letter-spacing:2px;width:300px">02 / HOCKEY EN LÍNEA</p>
+          <div class="elemento" style="height:635px;left:624px;top:137px;width:773px">
+            <div class="elemento" style="inset:0;overflow:hidden;pointer-events:none">
+              <img alt="Liam durante un partido de roller hockey" decoding="async" src="assets/d0c9b.png" class="elemento" style="height:100.06%;left:-17.21%;max-width:none;top:-0.03%;width:123.29%"/>
+            </div>
+          </div>
+        </section>
+        <!-- TRAYECTORIA EN ROLLERS -->
+        <section style="background:#0d2332;height:490px">
+          <div class="elemento" style="background:#58cce8;height:3px;left:70px;top:57px;width:22px"></div>
+          <p class="texto" style="font-weight:700;height:30px;line-height:18px;left:104px;color:#d7f4ff;font-size:12px;top:54px;letter-spacing:2px;width:440px">ROLLER HOCKEY / EVOLUCIÓN</p>
+          <p class="titulo" style="height:30px;line-height:80px;left:64px;color:#f5f9fc;font-size:69px;top:101px;width:1100px">CRECER SOBRE RUEDAS.</p>
+          <div class="elemento" style="background:#58cce8;height:97px;left:65px;top:239px;width:8px"></div>
+          <p class="titulo" style="height:30px;line-height:48px;left:89px;color:#d7f4ff;font-size:40px;top:233px;width:300px">2016–19</p>
+          <p class="texto" style="font-weight:700;height:30px;line-height:23px;left:89px;color:#f5f9fc;font-size:17px;top:307px;width:282px">TORNEOS DE MENORES</p>
+          <div class="elemento" style="background:#58cce8;height:97px;left:405px;top:239px;width:8px"></div>
+          <p class="titulo" style="height:30px;line-height:48px;left:429px;color:#d7f4ff;font-size:40px;top:233px;width:300px">2022</p>
+          <p class="texto" style="font-weight:700;height:30px;line-height:23px;left:429px;color:#f5f9fc;font-size:17px;top:307px;width:282px">PRIMERAS TEMPORADAS LARH</p>
+          <div class="elemento" style="background:#58cce8;height:97px;left:745px;top:239px;width:8px"></div>
+          <p class="titulo" style="height:30px;line-height:48px;left:769px;color:#d7f4ff;font-size:40px;top:233px;width:300px">2024</p>
+          <p class="texto" style="font-weight:700;height:30px;line-height:23px;left:769px;color:#f5f9fc;font-size:17px;top:307px;width:282px">LIGA NACIONAL · HOMBRES</p>
+          <div class="elemento" style="background:#58cce8;height:97px;left:1085px;top:239px;width:8px"></div>
+          <p class="titulo" style="height:30px;line-height:48px;left:1109px;color:#d7f4ff;font-size:40px;top:233px;width:300px">2025</p>
+          <p class="texto" style="font-weight:700;height:30px;line-height:23px;left:1109px;color:#f5f9fc;font-size:17px;top:307px;width:282px">LIGA NACIONAL · HOMBRES A</p>
+          <div class="elemento" style="background:#254456;height:1px;left:67px;top:405px;width:1300px"></div>
+        </section>
+        <!-- DUALIDAD -->
+        <section id="dualidad" style="background:#080b10;height:880px">
+          <div class="elemento" style="background:#58cce8;height:3px;left:72px;top:51px;width:22px"></div>
+          <p class="texto" style="font-weight:700;height:30px;line-height:18px;left:106px;color:#d7f4ff;font-size:12px;top:48px;letter-spacing:2px;width:440px">CAPÍTULO TRES / DOS DISCIPLINAS</p>
+          <p class="titulo" style="height:30px;line-height:74px;left:66px;color:#f5f9fc;font-size:63px;top:93px;width:1330px">EL MISMO JUEGO. DOS MANERAS DE SENTIRLO.</p>
+          <div class="elemento" style="height:429px;left:735px;top:222px;width:635px">
+            <div class="elemento" style="inset:0;overflow:hidden;pointer-events:none">
+              <img alt="Jugadores de hockey sobre rollers" decoding="async" src="assets/63c9d.png" class="elemento" style="height:101.18%;left:-0.94%;max-width:none;top:-1.17%;width:102.52%"/>
+            </div>
+          </div>
+          <div class="elemento" style="background:rgba(10,15,21,0.8);height:68px;left:735px;top:583px;width:635px"></div>
+          <p class="titulo" style="height:30px;line-height:42px;left:757px;color:#f5f9fc;font-size:34px;top:597px;letter-spacing:1px;width:580px">02 / SOBRE ROLLERS</p>
+          <p class="texto" style="font-weight:700;height:30px;line-height:25.27px;left:80px;color:#d7f4ff;font-size:19px;top:696px;letter-spacing:1px;width:580px">DESLIZAMIENTO · INERCIA · PRECISIÓN</p>
+          <p class="texto" style="font-weight:700;height:30px;line-height:25.27px;left:747px;color:#d7f4ff;font-size:19px;top:696px;letter-spacing:1px;width:600px">AGARRE · TRACCIÓN · ACELERACIÓN</p>
+          <p class="texto" style="font-weight:400;line-height:35px;left:72px;color:#9db0be;font-size:25px;top:767px;width:1260px">Ambas disciplinas se complementan: cambian los patines y la superficie, no el trabajo en equipo, la disciplina ni las ganas de mejorar.</p>
+          <div class="elemento" style="height:429px;left:72px;top:222px;width:631px">
+            <div class="elemento" style="inset:0;overflow:hidden;pointer-events:none">
+              <img alt="Jugadores de hockey sobre hielo" decoding="async" src="assets/14993.png" class="elemento" style="height:117.72%;left:-0.02%;max-width:none;top:-12.12%;width:100.04%"/>
+            </div>
+          </div>
+          <div class="elemento" style="height:68px;left:70px;top:583.5px;width:635px">
+            <img alt="" decoding="async" src="assets/30752.svg" class="elemento" style="display:block;inset:0;max-width:none;width:100%;height:100%"/>
+          </div>
+          <p class="titulo" style="height:30px;line-height:42px;left:92px;color:#f5f9fc;font-size:34px;top:597px;letter-spacing:1px;width:580px">01 / SOBRE HIELO</p>
+        </section>
+        <!-- CIERRE -->
+        <section style="background:#071823;height:792px">
+          <div class="elemento" style="background:#58cce8;height:7px;left:70px;top:88px;width:65px"></div>
+          <div class="titulo" style="height:30px;line-height:0;left:64px;color:#f5f9fc;font-size:129px;top:129px;width:1300px">
+            <p style="line-height:143px">NO SON DOS</p>
+            <p style="line-height:143px">HISTORIAS</p>
+            <p style="line-height:143px">SEPARADAS.</p>
+          </div>
+          <p class="titulo" style="height:30px;line-height:45px;left:74px;color:#58cce8;font-size:31px;top:610px;letter-spacing:0.5px;width:1270px">SON DOS FORMAS DE CRECER EN EL MISMO DEPORTE.</p>
+          <div class="elemento" style="background:#254456;height:1px;left:70px;top:698px;width:1300px"></div>
+          <p class="titulo" style="height:30px;line-height:36px;left:70px;color:#f5f9fc;font-size:26px;top:723px;width:370px">LIAM LUTTERAL</p>
+          <p class="texto" style="transform:translateX(-100%);font-weight:700;height:30px;line-height:15.96px;left:1380px;color:#9db0be;font-size:12px;text-align:right;top:738px;letter-spacing:1.5px;width:560px;white-space:pre-wrap">ARGENTINA   /   HOCKEY SOBRE HIELO Y ROLLERS</p>
+        </section>
       </div>
-    </section>
-
-    <section class="chapter chapter-ice" id="hielo">
-      <div class="chapter-photo hover-photo"><img src="assets/04_partido_hielo.jpeg" alt="Partido de hockey sobre hielo en una pista con varios jugadores" loading="lazy" /></div>
-      <div class="chapter-overlay"></div>
-      <div class="chapter-content">
-        <div class="chapter-topline reveal"><span>CAPÍTULO I</span><span>VELOCIDAD / CONTROL / PRECISIÓN</span></div>
-        <span class="chapter-num" aria-hidden="true">01</span>
-        <div class="chapter-word"><p class="reveal">PRIMERA SUPERFICIE</p><h2 class="display" data-split>HOCKEY<br>SOBRE<br><span>HIELO.</span></h2></div>
-        <div class="chapter-bottom"><p class="reveal">Del aprendizaje en torneos de menores a representar a Argentina en experiencias internacionales. El hielo me enseñó a anticipar, mantener el control y tomar decisiones a máxima velocidad.</p><a class="section-link" href="#hielo-timeline">VER MI RECORRIDO <span>↗</span></a></div>
-      </div>
-    </section>
-
-    <section class="timeline-block section-pad" id="hielo-timeline">
-      <div class="timeline-title reveal"><div><span class="kicker">01 / HOCKEY SOBRE HIELO</span><h2 class="display">MARCAS QUE<br><span>DEJAN HUELLA.</span></h2></div><span class="timeline-subtitle">UNA LÍNEA DE TIEMPO<br>CON LOS HITOS MÁS IMPORTANTES.</span></div>
-      <div class="timeline-wrap"><div class="timeline-rail" aria-hidden="true"><div class="timeline-rail-progress"></div></div>
-        <article class="milestone reveal"><span class="year">2017–19</span><span class="point"></span><div><h3>LOS PRIMEROS TORNEOS</h3><p>Copa Honor y Respeto y competencias de menores. Aprender a jugar en equipo y competir sobre hielo.</p></div><span class="milestone-index">01</span></article>
-        <article class="milestone reveal"><span class="year">2022</span><span class="point"></span><div><h3>TORNEO METROPOLITANO</h3><p>Más competencia, más exigencia y nuevos aprendizajes en la pista.</p></div><span class="milestone-index">02</span></article>
-        <article class="milestone reveal"><span class="year">2023</span><span class="point"></span><div><h3>SELECCIÓN ARGENTINA</h3><p>Amerigol LATAM Cup: primer puesto representando al seleccionado argentino.</p></div><span class="milestone-index">03</span></article>
-        <article class="milestone reveal"><span class="year">2024</span><span class="point"></span><div><h3>COPA MALVINAS ARGENTINAS</h3><p>Ushuaia y nuevas experiencias competitivas con el hockey nacional.</p></div><span class="milestone-index">04</span></article>
-        <article class="milestone reveal"><span class="year">2025</span><span class="point"></span><div><h3>ENTRENAR EN CANADÁ</h3><p>Camp de entrenamiento en Sault Ste. Marie, Ontario. Otro paso en mi formación deportiva.</p></div><span class="milestone-index">05</span></article>
-      </div>
-      <div class="timeline-photo media-reveal hover-photo"><img src="assets/06_duo_hielo.jpeg" alt="Liam conversando con otro jugador de la selección argentina en Canadá" loading="lazy" /><span>GROWTH IS EARNED. / 2025</span></div>
-    </section>
-
-    <section class="chapter chapter-rollers" id="rollers">
-      <div class="chapter-photo hover-photo"><img src="assets/07_accion_roller_2.jpeg" alt="Liam disputando una jugada de hockey sobre rollers en una pista celeste" loading="lazy" /></div>
-      <div class="chapter-overlay"></div>
-      <div class="chapter-content">
-        <div class="chapter-topline reveal"><span>CAPÍTULO II</span><span>AGILIDAD / LECTURA / ADAPTACIÓN</span></div>
-        <span class="chapter-num" aria-hidden="true">02</span>
-        <div class="chapter-word"><p class="reveal">SEGUNDA SUPERFICIE</p><h2 class="display" data-split>HOCKEY<br>SOBRE<br><span>ROLLERS.</span></h2></div>
-        <div class="chapter-bottom"><p class="reveal">Otra superficie, otro ritmo, la misma pasión. Desde los torneos infantiles hasta competir en la Liga Argentina de Roller Hockey Hombres A, cada partido me desafió a adaptarme.</p><a class="section-link" href="#rollers-timeline">VER MI RECORRIDO <span>↗</span></a></div>
-      </div>
-    </section>
-
-    <section class="timeline-block roller-timeline section-pad" id="rollers-timeline">
-      <div class="timeline-title reveal"><div><span class="kicker">02 / HOCKEY SOBRE ROLLERS</span><h2 class="display">CRECER<br><span>SOBRE RUEDAS.</span></h2></div><span class="timeline-subtitle">DEL PRIMER PATÍN<br>A LAS CATEGORÍAS MAYORES.</span></div>
-      <div class="timeline-wrap"><div class="timeline-rail" aria-hidden="true"><div class="timeline-rail-progress"></div></div>
-        <article class="milestone reveal"><span class="year">2016–19</span><span class="point"></span><div><h3>TORNEOS DE MENORES</h3><p>Competencias CAP en Mar del Plata y Rosario. Las bases de un recorrido sobre ruedas.</p></div><span class="milestone-index">01</span></article>
-        <article class="milestone reveal"><span class="year">2022</span><span class="point"></span><div><h3>LIGA ARGENTINA DE ROLLER HOCKEY</h3><p>Primeras temporadas en LARH y nuevos desafíos competitivos.</p></div><span class="milestone-index">02</span></article>
-        <article class="milestone reveal"><span class="year">2024</span><span class="point"></span><div><h3>LIGA NACIONAL / HOMBRES</h3><p>El salto hacia una etapa de mayor exigencia.</p></div><span class="milestone-index">03</span></article>
-        <article class="milestone reveal"><span class="year">2025</span><span class="point"></span><div><h3>LARH / HOMBRES A</h3><p>Competir al máximo nivel de la liga nacional: un nuevo objetivo cumplido.</p></div><span class="milestone-index">04</span></article>
-      </div>
-    </section>
-
-    <section class="gallery-scroll" id="momentos" aria-label="Momentos en fotografías">
-      <div class="gallery-sticky">
-        <div class="gallery-header"><span class="kicker">ENTRE EL HIELO Y EL ASFALTO</span><span>03 / IMÁGENES DE UN RECORRIDO</span></div>
-        <h2 class="display gallery-heading" data-split>EL DEPORTE<br><span>EN IMÁGENES.</span></h2>
-        <div class="gallery-track" id="galleryTrack">
-          <figure class="gallery-card"><img src="assets/01_portada_hielo.png" alt="Liam disparando al arco en hockey sobre hielo" loading="lazy" /><figcaption><span>01 / EL DISPARO</span><b>HIELO ↗</b></figcaption></figure>
-          <figure class="gallery-card"><img src="assets/05_accion_roller.jpeg" alt="Liam avanzando con el puck en roller hockey" loading="lazy" /><figcaption><span>02 / EN MOVIMIENTO</span><b>ROLLERS ↗</b></figcaption></figure>
-          <figure class="gallery-card"><img src="assets/08_individual_hielo.jpeg" alt="Liam controlando el puck sobre el hielo" loading="lazy" /><figcaption><span>03 / LA CONCENTRACIÓN</span><b>HIELO ↗</b></figcaption></figure>
-          <figure class="gallery-card"><img src="assets/07_accion_roller_2.jpeg" alt="Liam jugando hockey sobre rollers" loading="lazy" /><figcaption><span>04 / LA VELOCIDAD</span><b>ROLLERS ↗</b></figcaption></figure>
-        </div>
-        <div class="gallery-progress"><span>DESLIZÁ PARA RECORRER LAS FOTOS</span><div class="gallery-progress-line"><i id="galleryProgress"></i></div><span>04 MOMENTOS</span></div>
-      </div>
-    </section>
-
-    <section class="duality section-pad" id="dualidad">
-      <div class="section-top reveal"><span class="crosshair">+</span><span>CAPÍTULO III</span><span>LA CONEXIÓN</span></div>
-      <span class="kicker reveal">DOS SUPERFICIES / UNA IDENTIDAD</span>
-      <h2 class="display duality-title" data-split>EL MISMO JUEGO.<br><span>DOS MANERAS DE SENTIRLO.</span></h2>
-      <div class="versus-photos">
-        <article class="versus-card media-reveal hover-photo"><div class="versus-image"><img src="assets/08_individual_hielo.jpeg" alt="Liam en la pista de hockey sobre hielo" loading="lazy" /></div><div class="versus-card-label"><span>01 / ICE</span><strong>HIELO</strong><span>↗</span></div><div class="versus-details"><span>DESLIZAMIENTO</span><span>INERCIA</span><span>PRECISIÓN</span></div></article>
-        <div class="versus-center" aria-hidden="true">×</div>
-        <article class="versus-card media-reveal hover-photo"><div class="versus-image"><img src="assets/05_accion_roller.jpeg" alt="Liam jugando hockey sobre rollers" loading="lazy" /></div><div class="versus-card-label"><span>02 / INLINE</span><strong>ROLLERS</strong><span>↗</span></div><div class="versus-details"><span>AGARRE</span><span>TRACCIÓN</span><span>AGILIDAD</span></div></article>
-      </div>
-      <div class="manifesto"><span class="manifesto-no">03 — LO QUE COMPARTEN</span><p class="reveal">CAMBIAN LOS PATINES Y LA SUPERFICIE.<br><strong>NO CAMBIAN LA DISCIPLINA, EL EQUIPO NI LA PASIÓN.</strong></p><div class="manifesto-pillbox"><span>01 / DISCIPLINA</span><span>02 / ADAPTACIÓN</span><span>03 / EQUIPO</span></div></div>
-    </section>
-
-    <section class="outro" id="final">
-      <div class="outro-halo" aria-hidden="true"></div><span class="kicker reveal">LIAM LUTTERAL / PORTFOLIO 2026</span>
-      <h2 class="display" data-split>NO SON DOS<br>HISTORIAS<br><span>SEPARADAS.</span></h2>
-      <div class="outro-bottom"><p>SON DOS FORMAS DE CRECER<br>EN EL MISMO DEPORTE.</p><a href="#inicio" aria-label="Volver al inicio de la página" class="back-to-top">VOLVER ARRIBA <span>↗</span></a></div>
-    </section>
-  </main>
-
-  <footer class="footer"><a href="#inicio" class="footer-logo">LL<span>.</span></a><span>LIAM LUTTERAL © 2026</span><span>HOCKEY SOBRE HIELO & ROLLERS</span><a href="#inicio">BACK TO TOP ↑</a></footer>
-</body>
+    </main>
+  </body>
 </html>
