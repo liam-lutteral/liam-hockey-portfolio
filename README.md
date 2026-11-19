@@ -1,19 +1,36 @@
-# Liam Lutteral — Hockey
+# Liam Lutteral - Hockey
 
-Portfolio basado en el diseño final de Figma, con sus fotos y tipografías originales.
+Portfolio basado en el diseño final de Figma.
 
 ## Abrir la página
+Descargá el repositorio y abrí `site/index.html` en el navegador.
 
-Descargá el repositorio, descomprimilo y abrí `site/index.html` con el navegador. No hace falta instalar paquetes ni compilar; todos los recursos están incluidos.
+## Dónde está la animación
+Abrí `site/script.js` y buscá:
+
+```js
+// # ANIMACION HIELO X ROLLERS - ESTA ES LA FUNCION
+function moverFranja() {
+  const desplazamiento = -window.scrollY * 0.3 / escala;
+  franja.style.transform = `translateX(${desplazamiento}px)`;
+}
+```
+
+- `window.scrollY`: cuánto bajaste por la página.
+- El signo `-`: mueve la franja a la izquierda.
+- `0.3`: controla la velocidad.
+- `/ escala`: compensa el tamaño del diseño.
+- `translateX`: aplica el desplazamiento horizontal.
+
+Al final del archivo, `addEventListener('scroll', moverFranja)` hace que se ejecute al bajar o subir.
 
 ## Archivos
+- `site/index.html`: textos, fotos y secciones.
+- `site/styles.css`: fuentes y estilos compartidos.
+- `site/script.js`: animación de la franja y ajuste del tamaño.
+- `site/assets/`: fotos y fuentes.
 
-- `site/index.html` contiene las secciones, los textos y la composición de escritorio.
-- `site/styles.css` contiene las fuentes locales y los estilos generales.
-- `site/script.js` ajusta la escala y mueve la franja de hielo y rollers con el scroll.
-- `site/assets/` contiene las fotos, el vector y las fuentes del diseño.
-- `docs/explicacion-codigo.md` explica el funcionamiento.
+Las clases `titulo`, `texto` y `elemento` agrupan estilos que antes estaban repetidos en el HTML. La función `ajustarPagina()` mantiene las proporciones del diseño al cambiar el ancho de la ventana.
 
-La composición conserva las proporciones de escritorio del Figma. Los enlaces del menú llevan a cada sección. Las preferencias de movimiento reducido desactivan el desplazamiento de la franja y el scroll suave.
+La única animación es la franja. Si el sistema tiene activado el movimiento reducido, se queda quieta.
 
-El workflow existente de GitHub Pages publica la carpeta `site/` al subir cambios a `main`.

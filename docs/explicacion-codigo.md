@@ -1,29 +1,46 @@
-# Cómo funciona mi portfolio
+# Cómo explicar mi portfolio
 
-La página está hecha con HTML, CSS y JavaScript. No necesita instalar paquetes ni compilar. Para verla, abro `site/index.html` en el navegador.
+Es una página estática hecha con HTML, CSS y JavaScript.
 
-## HTML
+## HTML y CSS
+`site/index.html` tiene las secciones, los textos y las imágenes. Las posiciones conservan el diseño de Figma.
 
-`site/index.html` contiene las secciones, los textos, las fotos y la distribución del diseño final de Figma. La composición base mide 1440 × 6220 píxeles y sus posiciones y tamaños están definidos en los estilos de cada elemento.
+`site/styles.css` tiene las fuentes y los estilos generales. Para no repetir las mismas propiedades en todas las etiquetas, hay tres clases:
+- `titulo`: textos con la fuente Anton.
+- `texto`: textos con la fuente Inter.
+- `elemento`: formas e imágenes que tienen posición absoluta.
 
-`#viewport` es el contenedor visible y `#portfolio` contiene la composición completa. Los enlaces del menú usan anclas para ir a las secciones. `#marquee` identifica la franja que se mueve al bajar por la página.
+Los enlaces como `href="#hielo"` llevan a la sección con `id="hielo"`.
 
-## CSS
+## # Animación HIELO X ROLLERS
+Está en `site/script.js`, dentro de `moverFranja()`. Tiene arriba este comentario:
 
-`site/styles.css` carga las fuentes Anton e Inter desde `site/assets/`. También define el fondo, los estilos generales, el efecto al pasar por un enlace y el foco visible para navegar con el teclado.
+```js
+// # ANIMACION HIELO X ROLLERS - ESTA ES LA FUNCION
+```
 
-La preferencia `prefers-reduced-motion` desactiva el scroll suave y las transiciones de los enlaces.
+La función calcula cuánto mover la franja:
+```js
+const desplazamiento = -window.scrollY * 0.3 / escala;
+franja.style.transform = `translateX(${desplazamiento}px)`;
+```
 
-## JavaScript
+`window.scrollY` indica cuánto bajé. El signo negativo mueve el texto hacia la izquierda; `0.3` controla la velocidad; dividir por `escala` compensa el tamaño con el que se muestra la página. `translateX` mueve el elemento horizontalmente.
 
-`site/script.js` calcula la escala dividiendo el ancho disponible por 1440. Aplica esa escala a `#portfolio` y ajusta la altura de `#viewport` para que se pueda recorrer toda la página.
+Por ejemplo: con escala 1 y scroll de 500 píxeles, el desplazamiento es -150 píxeles.
 
-Al hacer scroll, mueve `#marquee` horizontalmente según cuánto se haya bajado. Usa `requestAnimationFrame` para agrupar las actualizaciones. Si está activada la preferencia de movimiento reducido, la franja queda quieta.
+Esta línea llama a la función cuando hago scroll:
+```js
+window.addEventListener('scroll', moverFranja);
+```
 
-La escala se recalcula al cambiar el tamaño de la ventana. Así se mantienen las proporciones de escritorio del Figma.
+Para decirlo al profesor: “Al bajar o subir, tomo el valor del scroll, calculo un desplazamiento y lo aplico a la franja con translateX”.
 
-## Recursos y publicación
+## Ajuste de tamaño
+`ajustarPagina()` divide el ancho de la ventana por 1440 para obtener la escala. Cambia el tamaño visual del contenido y ajusta la altura del contenedor, tomando 6220 como altura original. Se ejecuta al cargar y al cambiar el tamaño de la ventana.
 
-`site/assets/` guarda las siete fotos PNG, un vector SVG y cuatro archivos de fuentes. Las rutas son relativas y funcionan abriendo el HTML directamente.
+Esto conserva las proporciones del diseño de escritorio. No reorganiza el contenido en columnas distintas para celular.
 
-`.github/workflows/pages.yml` publica la carpeta `site/` en GitHub Pages cuando se suben cambios a `main`.
+## Movimiento reducido
+En CSS, `@media (prefers-reduced-motion: reduce)` deja quieta la franja cuando el usuario tiene activada esa preferencia en su sistema.
+

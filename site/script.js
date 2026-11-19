@@ -1,25 +1,23 @@
-const portfolio = document.getElementById('portfolio');
-const viewport = document.getElementById('viewport');
-const marquee = document.getElementById('marquee');
-const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-let scale = 1;
-let scheduled = false;
-function updateMarquee() {
-  marquee.style.transform = reducedMotion.matches ? 'none' : `translateX(${-window.scrollY * 0.3 / scale}px)`;
-  scheduled = false;
+const pagina = document.getElementById('portfolio');
+const contenedor = document.getElementById('viewport');
+const franja = document.getElementById('marquee');
+let escala = 1;
+
+// # ANIMACION HIELO X ROLLERS - ESTA ES LA FUNCION
+function moverFranja() {
+  const desplazamiento = -window.scrollY * 0.3 / escala;
+  franja.style.transform = `translateX(${desplazamiento}px)`;
 }
-function resizePortfolio() {
-  scale = document.documentElement.clientWidth / 1440;
-  portfolio.style.transform = `scale(${scale})`;
-  viewport.style.height = `${6220 * scale}px`;
-  updateMarquee();
+
+// Ajusta el tamaño del diseño a la ventana.
+function ajustarPagina() {
+  escala = document.documentElement.clientWidth / 1440;
+  pagina.style.transform = `scale(${escala})`;
+  contenedor.style.height = `${6220 * escala}px`;
+  moverFranja();
 }
-window.addEventListener('resize', resizePortfolio);
-window.addEventListener('scroll', () => {
-  if (!scheduled) {
-    scheduled = true;
-    requestAnimationFrame(updateMarquee);
-  }
-}, { passive: true });
-reducedMotion.addEventListener('change', updateMarquee);
-resizePortfolio();
+
+window.addEventListener('scroll', moverFranja);
+window.addEventListener('resize', ajustarPagina);
+ajustarPagina();
+
