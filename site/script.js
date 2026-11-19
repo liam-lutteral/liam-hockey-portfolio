@@ -155,7 +155,6 @@
     });
 
     function moverCursor() {
-      // En cada cuadro recorre el 16% de la distancia que le falta hasta el mouse.
       cursorX += (mouseX - cursorX) * 0.16;
       cursorY += (mouseY - cursorY) * 0.16;
       cursor.style.left = `${cursorX}px`;
@@ -165,7 +164,6 @@
     requestAnimationFrame(moverCursor);
   }
 
-  // En celular las fotos se deslizan con el dedo; la barra acompaña ese movimiento.
   fotosGaleria?.addEventListener('scroll', () => {
     if (pantallaChica.matches && progresoGaleria) {
       const recorrido = fotosGaleria.scrollWidth - fotosGaleria.clientWidth;
